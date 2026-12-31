@@ -13,13 +13,15 @@ spring:
 
   # ASR-004 (Scalability): HikariCP Connection Pooling & Hibernate Batching
   datasource:
-    url: jdbc:postgresql://primary-db:5432,standby-db:5432/sipp_bolphis?targetServerType=primary&connectTimeout=3&socketTimeout=5
+    url: jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres?sslmode=require&connectTimeout=10&socketTimeout=15
+    username: postgres.xgcqufamziwadjnrjqfp
+    password: c1F49EzrZg3Hz2sC
     driver-class-name: org.postgresql.Driver
     hikari:
       pool-name: SippBolphisHikariPool
       maximum-pool-size: 12
       minimum-idle: 4
-      connection-timeout: 3000
+      connection-timeout: 10000
       idle-timeout: 300000
       max-lifetime: 1800000
 
@@ -52,7 +54,7 @@ management:
 server:
   port: 8443
   ssl:
-    enabled: true
+    enabled: false
     protocol: TLS
     enabled-protocols: TLSv1.3,TLSv1.2
     key-store: classpath:keystore/sipp-bolphis.p12
