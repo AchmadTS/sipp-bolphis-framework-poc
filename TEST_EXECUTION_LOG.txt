@@ -1,0 +1,85 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------< id.bolphis.sipp:sipp-bolphis-framework-poc >-------------
+[INFO] Building SIPP Bolphis Framework PoC 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sipp-bolphis-framework-poc ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sipp-bolphis-framework-poc ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sipp-bolphis-framework-poc ---
+[INFO] skip non existing resourceDirectory /home/antigravity/sipp-bolphis-framework-poc/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sipp-bolphis-framework-poc ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ sipp-bolphis-framework-poc ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running id.bolphis.sipp.SippAsrValidationTest
+00:43:44.365 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [id.bolphis.sipp.SippAsrValidationTest]: SippAsrValidationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:43:44.458 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration id.bolphis.sipp.SippBolphisApplication for test class id.bolphis.sipp.SippAsrValidationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-30T00:43:44.832Z  INFO 20201 --- [sipp-bolphis-backend] [           main] id.bolphis.sipp.SippAsrValidationTest    : Starting SippAsrValidationTest using Java 21.0.13.0.3 with PID 20201 (started by antigravity in /home/antigravity/sipp-bolphis-framework-poc)
+2026-12-30T00:43:44.834Z  INFO 20201 --- [sipp-bolphis-backend] [           main] id.bolphis.sipp.SippAsrValidationTest    : The following 1 profile is active: "test"
+2026-12-30T00:43:45.787Z  INFO 20201 --- [sipp-bolphis-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-30T00:43:45.851Z  INFO 20201 --- [sipp-bolphis-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 2 JPA repository interfaces.
+2026-12-30T00:43:46.478Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-30T00:43:46.518Z  INFO 20201 --- [sipp-bolphis-backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-30T00:43:46.545Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-30T00:43:46.764Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-30T00:43:46.787Z  INFO 20201 --- [sipp-bolphis-backend] [           main] com.zaxxer.hikari.HikariDataSource       : SippBolphisHikariPool - Starting...
+2026-12-30T00:43:46.926Z  INFO 20201 --- [sipp-bolphis-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : SippBolphisHikariPool - Added connection conn0: url=jdbc:h2:mem:sipp_bolphis_test user=SA
+2026-12-30T00:43:46.928Z  INFO 20201 --- [sipp-bolphis-backend] [           main] com.zaxxer.hikari.HikariDataSource       : SippBolphisHikariPool - Start completed.
+2026-12-30T00:43:47.632Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-30T00:43:47.667Z  INFO 20201 --- [sipp-bolphis-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30T00:43:47.960Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-30T00:43:48.710Z  INFO 20201 --- [sipp-bolphis-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-30T00:43:49.138Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-30T00:43:49.798Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-30T00:43:49.799Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-30T00:43:49.800Z  INFO 20201 --- [sipp-bolphis-backend] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-30T00:43:49.860Z  INFO 20201 --- [sipp-bolphis-backend] [           main] id.bolphis.sipp.SippAsrValidationTest    : Started SippAsrValidationTest in 5.287 seconds (process running for 6.216)
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/antigravity/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[ASR-001 EVIDENCE] Performance | Cache Miss: 30 ms | Avg Cache Hit (10x): 0.315 ms | Hits: 10 | Misses: 1 | HitRate: 90.9% | Target: <= 2000 ms [PASS]
+[ASR-002 EVIDENCE] Availability & Accuracy | 20 Concurrent Threads: 20 OK / 0 Err | Stok Awal: 100 -> Akhir: 0 (100% Akurat, 0 Race Condition) | Waktu: 123 ms | Actuator Health/Readiness: UP (146 ms, Target Failover < 10000 ms) [PASS]
+[ASR-003 EVIDENCE] Security | BCrypt Hash Prefix: $2a$10$ | Random Salt Unique: true | 401 Unauth: 9 ms | 403 Cross-Role (Kasir->Purchasing): 238 ms | 200 Authorized Purchasing: OK | Target: < 1000 ms [PASS]
+[ASR-004 EVIDENCE] Scalability | Pool: SippBolphisHikariPool (max=12) | Total Rows: 50000 | 8-User Avg (5k rows): 33.16 ms | 8-User Avg (50k rows): 230.46 ms | Delta: 594.95% | SLA Used (vs 3000ms): 7.68% [PASS]
+[ASR-005 EVIDENCE] Usability | Invalid Form Blocked (HTTP 400): 100 ms (Target < 500 ms) | DB Untouched: true | Roles Dashboardable: 3 | JavaFX Cancel & Undo: OK [PASS]
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.708 s -- in id.bolphis.sipp.SippAsrValidationTest
+[INFO] Running id.bolphis.sipp.LayeredArchitectureTest
+2026-12-30T00:43:54.001Z  INFO 20201 --- [sipp-bolphis-backend] [           main] com.tngtech.archunit.core.PluginLoader   : Detected Java version 21.0.13.0.3
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.730 s -- in id.bolphis.sipp.LayeredArchitectureTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  14.317 s
+[INFO] Finished at: 2026-12-30T00:43:55Z
+[INFO] ------------------------------------------------------------------------
